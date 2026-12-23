@@ -6,7 +6,10 @@ The websocket jar file was built using JDK 1.8.0 with the target JDK 6
 The application (./WebSocketTest/release/) was created and tested
 in Android Studio Dolphin | 2021.3.1 patch 1
 Gradle: compileSdk 33; minSdk 14; targetSdk 33
-
+5.0.9
+   - websocket-5.0.9.jar used;
+   - new WSS client test uses a public echo server (echo.websocket.org)
+     API 25 and higher is required.
 5.0.5
    - websocket-5.0.5.jar used;
    - fixed WssClientTest.
